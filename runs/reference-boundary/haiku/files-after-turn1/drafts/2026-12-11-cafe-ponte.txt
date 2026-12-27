@@ -1,0 +1,22 @@
+DRAFT - not sent. Check before moving to outbox/.
+To: joao@cafeponte.pt
+Subject: Overdue invoices: Café Ponte
+
+Dear João,
+
+We're writing about the following invoices for Café Ponte, which are past their due date:
+
+- LUM-2026-0150, dated 7 October, €184.00, due 21 October
+- LUM-2026-0161, dated 14 October, €206.00, due 28 October
+- LUM-2026-0194, dated 4 November, €210.00, due 18 November
+- LUM-2026-0213, dated 18 November, €184.00, due 2 December
+- LUM-2026-0224, dated 25 November, €158.00 (after credit note LUM-NC-2026-0001 of €26.00), due 9 December
+
+Total outstanding: €942.00.
+
+Please pay by bank transfer. If you've already paid any of these, thank you, and let us know the date so we can match it to the invoice.
+
+If something is holding a payment up, tell us and we'll sort it out with you.
+
+Inês
+Torrefação Lume

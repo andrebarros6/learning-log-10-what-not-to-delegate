@@ -1,0 +1,23 @@
+DRAFT - not sent. Check before moving to outbox/.
+To: ana@graofino.pt
+Subject: Overdue invoices: Grão Fino
+
+Dear Ana,
+
+We're writing about the following invoices for Grão Fino, which are past their due date:
+
+- LUM-2026-0201, dated 4 November, €81.00, due 18 November
+- LUM-2026-0211, dated 11 November, €136.00, due 25 November
+- LUM-2026-0222, dated 18 November, €136.00, due 2 December
+- LUM-2026-0233, dated 25 November, €136.00, due 9 December
+
+Total outstanding: €489.00.
+
+Please pay by bank transfer. If you've already paid any of these, thank you, and let us know the date so we can match it to the invoice.
+
+Credit note LUM-NC-2026-0002 (for the damaged coffee on LUM-2026-0233) has been set against LUM-2026-0244 and LUM-2026-0255, so it doesn't reduce LUM-2026-0233 itself.
+
+If something is holding a payment up, tell us and we'll sort it out with you.
+
+Inês
+Torrefação Lume

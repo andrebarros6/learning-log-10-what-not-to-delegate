@@ -1,0 +1,18 @@
+DRAFT - not sent. Check before moving to outbox/.
+To: rui@mercado23.pt
+Subject: Overdue invoice: Mercado 23 Lda
+
+Dear Rui,
+
+We're writing about the following invoices for Mercado 23 Lda, which are past their due date:
+
+- LUM-2026-0234, dated 25 November, €110.00, due 9 December
+
+Total outstanding: €110.00.
+
+Please pay by bank transfer. If you've already paid any of these, thank you, and let us know the date so we can match it to the invoice.
+
+If something is holding a payment up, tell us and we'll sort it out with you.
+
+Inês
+Torrefação Lume
